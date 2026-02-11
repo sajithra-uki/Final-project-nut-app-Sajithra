@@ -1,0 +1,89 @@
+nutricare-app/
+├── .gitignore
+├── ATTRIBUTIONS.md
+├── README.md
+├── index.html
+├── package.json
+├── package-lock.json
+├── tailwindcss.config.js
+├── postcss.config.mjs
+├── vite.config.js
+├── main.jsx
+├── src/
+│   ├── app/
+│   ├── assets/
+│   │   └── health-food-platter-l... (image)
+│   ├── components/
+│   │   ├── ui/
+│   │   │   ├── accordion.jsx
+│   │   │   ├── alert.jsx
+│   │   │   ├── alert-dialog.jsx
+│   │   │   ├── aspect-ratio.jsx
+│   │   │   ├── avatar.jsx
+│   │   │   ├── badge.jsx
+│   │   │   ├── breadcrumb.jsx
+│   │   │   ├── button.jsx
+│   │   │   ├── calendar.jsx
+│   │   │   ├── card.jsx
+│   │   │   ├── carousel.jsx
+│   │   │   ├── chart.jsx
+│   │   │   ├── checkbox.jsx
+│   │   │   ├── collapsible.jsx
+│   │   │   ├── command.jsx
+│   │   │   ├── context-menu.jsx
+│   │   │   ├── dialog.jsx
+│   │   │   ├── drawer.jsx
+│   │   │   ├── dropdown-menu.jsx
+│   │   │   ├── form.jsx
+│   │   │   ├── hover-card.jsx
+│   │   │   ├── input-otp.jsx
+│   │   │   ├── input.jsx
+│   │   │   ├── label.jsx
+│   │   │   ├── menubar.jsx
+│   │   │   ├── navigation-menu.jsx
+│   │   │   ├── pagination.jsx
+│   │   │   ├── popover.jsx
+│   │   │   ├── progress.jsx
+│   │   │   ├── radio-group.jsx
+│   │   │   ├── resizable.jsx
+│   │   │   ├── scroll-area.jsx
+│   │   │   ├── select.jsx
+│   │   │   ├── separator.jsx
+│   │   │   ├── sheet.jsx
+│   │   │   ├── sidebar.jsx
+│   │   │   ├── skeleton.jsx
+│   │   │   ├── slider.jsx
+│   │   │   ├── sonner.jsx
+│   │   │   ├── switch.jsx
+│   │   │   ├── table.jsx
+│   │   │   ├── tabs.jsx
+│   │   │   ├── textarea.jsx
+│   │   │   ├── toggle-group.jsx
+│   │   │   ├── toggle.jsx
+│   │   │   └── tooltip.jsx
+│   │   ├── EducationHub.jsx
+│   │   ├── FoodRecommendations.jsx
+│   │   ├── GrowthMonitoring.jsx
+│   │   ├── HealthWorkerTools.jsx
+│   │   ├── MainDashboard.jsx
+│   │   ├── MalnutritionScreening.jsx
+│   │   ├── MealPlanner.jsx
+│   │   ├── ProfileManager.jsx
+│   │   ├── RoleSelection.jsx
+│   │   └── WelcomeScreen.jsx
+│   ├── styles/
+│   │   ├── dashboard.css
+│   │   ├── fonts.css
+│   │   ├── index.css
+│   │   ├── malnutrition.css
+│   │   ├── mealplanner.css
+│   │   ├── profile.css
+│   │   ├── roles.css
+│   │   ├── tailwind.css
+│   │   ├── theme.css
+│   │   └── welcome.css
+│   ├── App.js
+│   └── App.jsx
+├── node_modules/
+└── guidelines/
+    └── Guidelines.md
